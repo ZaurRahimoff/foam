@@ -1,0 +1,102 @@
+<?php
+
+namespace App\Utils;
+
+final class GeneralUtil
+{
+    public static function cities(): array
+    {
+        return [
+            "Bakı",
+            "Xırdalan",
+            "Sumqayıt",
+            "Astara",
+            "Ağdaş",
+            "Ağstafa",
+            "Beyləqan",
+            "Biləsuvar",
+            "Bərdə",
+            "Cəlilabad",
+            "Gəncə",
+            "Gədəbəy",
+            "Göytəpə",
+            "Göyçay",
+            "Hacıqabul",
+            "Lənkəran",
+            "Masallı",
+            "Mingəçevir",
+            "Naxçıvan",
+            "Neftçala",
+            "Oğuz",
+            "Kürdəmir",
+            "Qax",
+            "Quba",
+            "Qusar",
+            "Qəbələ",
+            "Saatlı",
+            "Sabirabad",
+            "Salyan",
+            "Siyəzən",
+            "Tovuz",
+            "Xaçmaz",
+            "Ağdam",
+            "Xudat",
+            "Ağsu",
+            "Xızı",
+            "Balakən",
+            "Yevlax",
+            "Culfa",
+            "Zaqatala",
+            "Daşkəsən",
+            "Zərdab",
+            "Füzuli",
+            "İmişli",
+            "Goranboy",
+            "İsmayıllı",
+            "Göygöl",
+            "Şabran",
+            "Lerik",
+            "Şamaxı",
+            "Nabran",
+            "Şirvan",
+            "Qazax",
+            "Şəki",
+            "Qobustan",
+            "Şəmkir",
+            "Tərtər",
+            "Ucar",
+            "Naftalan",
+            "Horadiz",
+            "Ağcabədi",
+            "Şuşa",
+            "Laçın",
+            "Kəlbəcər",
+            "Fizuli",
+            "Cəbrayıl",
+            "Zəngilan",
+            "Qubadlı",
+            "Hadrut",
+            "Xankəndi",
+            "Xocalı"
+        ];
+    }
+
+    public static function regions(): array
+    {
+        return [
+            "Abşeron",
+            "Binəqədi",
+            "Nizami",
+            "Nərimanov",
+            "Nəsimi",
+            "Pirallahı",
+            "Qaradağ",
+            "Sabunçu",
+            "Suraxanı",
+            "Səbail",
+            "Xətai",
+            "Xəzər",
+            "Yasamal"
+        ];
+    }
+}
